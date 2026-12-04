@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-04T08:36:40+09:00",
+ "generatedAt": "2026-12-04T09:06:54+09:00",
  "flowDate": "20261203",
- "stocks": 2774,
+ "stocks": 2772,
  "errors": 0,
  "pbr": 2744,
- "lowPbr": 450,
- "per": 1708,
- "lowPer": 8,
+ "lowPbr": 389,
+ "per": 1717,
+ "lowPer": 6,
  "lowPerByCap": {
-  "le1": 2,
-  "le1_5": 8,
-  "le5": 86,
-  "le10": 229,
-  "le15": 302
+  "le1": 1,
+  "le1_5": 6,
+  "le5": 75,
+  "le10": 198,
+  "le15": 259
  },
- "cloud": 0,
- "cloudBreak": 0,
+ "cloud": 3,
+ "cloudBreak": 1,
  "chartDays": 369,
- "elapsedSec": 285.5
+ "elapsedSec": 266.3
 }
