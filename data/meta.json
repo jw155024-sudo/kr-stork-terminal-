@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-23T20:09:17+09:00",
- "flowDate": "20261222",
+ "generatedAt": "2026-12-23T20:39:20+09:00",
+ "flowDate": "20261223",
  "stocks": 2776,
  "errors": 0,
  "pbr": 2749,
@@ -17,5 +17,5 @@
  "cloud": 39,
  "cloudBreak": 23,
  "chartDays": 369,
- "elapsedSec": 182.2
+ "elapsedSec": 175.6
 }
